@@ -1,0 +1,12 @@
+
+---------->icons
+--->https://react-icons.github.io/react-icons
+npm install react-icons
+npm install react-simple-typewriter
+
+
+--->numbers
+npm install react-countup react-intersection-observer
+These will animate numbers when the section appears on screen.
+
+
